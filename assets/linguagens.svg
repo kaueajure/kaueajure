@@ -5,23 +5,23 @@
 <text x="30" y="69" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#8b949e">Percentuais por bytes de codigo identificados pelo GitHub Linguist</text>
 <text x="30" y="111" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start" fill="#c9d1d9">TypeScript</text>
 <rect x="260" y="94" width="460" height="17" rx="5" fill="#21262d"/>
-<rect x="260" y="94" width="169" height="17" rx="5" fill="#58a6ff"/>
-<text x="805" y="111" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" text-anchor="end" fill="#f0f6fc">36.8%</text>
+<rect x="260" y="94" width="170" height="17" rx="5" fill="#58a6ff"/>
+<text x="805" y="111" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" text-anchor="end" fill="#f0f6fc">37.0%</text>
 <text x="30" y="152" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start" fill="#c9d1d9">HTML</text>
 <rect x="260" y="135" width="460" height="17" rx="5" fill="#21262d"/>
 <rect x="260" y="135" width="100" height="17" rx="5" fill="#3fb950"/>
-<text x="805" y="152" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" text-anchor="end" fill="#f0f6fc">21.8%</text>
+<text x="805" y="152" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" text-anchor="end" fill="#f0f6fc">21.7%</text>
 <text x="30" y="193" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start" fill="#c9d1d9">Python</text>
 <rect x="260" y="176" width="460" height="17" rx="5" fill="#21262d"/>
 <rect x="260" y="176" width="63" height="17" rx="5" fill="#d2a8ff"/>
-<text x="805" y="193" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" text-anchor="end" fill="#f0f6fc">13.8%</text>
+<text x="805" y="193" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" text-anchor="end" fill="#f0f6fc">13.7%</text>
 <text x="30" y="234" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start" fill="#c9d1d9">JavaScript</text>
 <rect x="260" y="217" width="460" height="17" rx="5" fill="#21262d"/>
 <rect x="260" y="217" width="58" height="17" rx="5" fill="#f0883e"/>
 <text x="805" y="234" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" text-anchor="end" fill="#f0f6fc">12.6%</text>
 <text x="30" y="275" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start" fill="#c9d1d9">C</text>
 <rect x="260" y="258" width="460" height="17" rx="5" fill="#21262d"/>
-<rect x="260" y="258" width="20" height="17" rx="5" fill="#f778ba"/>
+<rect x="260" y="258" width="19" height="17" rx="5" fill="#f778ba"/>
 <text x="805" y="275" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" text-anchor="end" fill="#f0f6fc">4.2%</text>
 <text x="30" y="316" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start" fill="#c9d1d9">Java</text>
 <rect x="260" y="299" width="460" height="17" rx="5" fill="#21262d"/>
@@ -31,5 +31,5 @@
 <rect x="260" y="340" width="460" height="17" rx="5" fill="#21262d"/>
 <rect x="260" y="340" width="33" height="17" rx="5" fill="#58a6ff"/>
 <text x="805" y="357" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" text-anchor="end" fill="#f0f6fc">7.2%</text>
-<text x="30" y="414" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#8b949e">Projetos publicos e privados | 02/12/2026 (UTC)</text>
+<text x="30" y="414" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#8b949e">Projetos publicos e privados | 03/12/2026 (UTC)</text>
 </svg>
